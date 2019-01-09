@@ -5,7 +5,7 @@ Tooltip представляет из себя элемент, который п
 В JS:
 ```javascript
 Faze.add({
-  pluginName: 'ProductTooltips',
+  pluginName: 'TooltipExample',
   condition: document.querySelectorAll('.informer').length,
   callback: () => {
     for (const informerNode of document.querySelectorAll('.informer')) {
