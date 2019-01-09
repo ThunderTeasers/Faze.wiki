@@ -6,6 +6,7 @@ Tooltip представляет из себя элемент, который п
 * [Пример с инициализацией через JS](#js-initialization)
   * [Параметры инициализации](#js-initialization-params)
 * [Пример с инициализацией через HTML](#html-initialization)
+  * [Параметры инициализации](#html-initialization-params)
 
 <a id="js-initialization"></a>
 # Пример с инициализацией через JS
@@ -72,3 +73,15 @@ Faze.add({
   Блок с подсказкой
 </div>
 ```
+
+<a id="html-initialization-params"></a>
+## Параметры инициализации
+### data-faze-tooltip-text
+**Описание:** текст подсказки
+
+**По умолчанию:** ''
+
+### data-faze-tooltip-side
+**Описание:** сторона с которой должена появляться подсказка
+
+**По умолчанию:** 'bottom'
