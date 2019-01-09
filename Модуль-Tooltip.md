@@ -5,7 +5,8 @@ Tooltip представляет из себя элемент, который п
 
 [Пример с инициализацией в JS](#js-initialization)
 
-# Пример с инициализацией в JS<a href="js-initialization"></a>
+<a id="js-initialization"></a>
+# Пример с инициализацией в JS
 В JS:
 ```javascript
 Faze.add({
