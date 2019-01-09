@@ -1,15 +1,15 @@
 ## Описание
 Tooltip представляет из себя элемент, который появляется сбоку(с любого из четырех) от элемента и содержит текст-подсказку.
 
-## Пример
+## Пример с инициализацией в JS
 В JS:
 ```javascript
   Faze.add({
     pluginName: 'ProductTooltips',
     condition: document.querySelectorAll('.informer').length,
     callback: () => {
-      for (const informer of document.querySelectorAll('.informer')) {
-        new Faze.Tooltip(informer);
+      for (const informerNode of document.querySelectorAll('.informer')) {
+        new Faze.Tooltip(informerNode);
       }
     }
   });
