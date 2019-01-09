@@ -3,13 +3,13 @@ Tooltip представляет из себя элемент, который п
 
 **Оглавление**
 
-* [Пример с инициализацией через JS](#js-initialization)
+* [Пример инициализациии через JS](#js-initialization)
   * [Параметры инициализации](#js-initialization-params)
-* [Пример с инициализацией через HTML](#html-initialization)
+* [Пример инициализациии через HTML](#html-initialization)
   * [Параметры инициализации](#html-initialization-params)
 
 <a id="js-initialization"></a>
-# Пример с инициализацией через JS
+# Пример инициализации через JS
 В JS:
 ```javascript
 Faze.add({
@@ -67,7 +67,7 @@ Faze.add({
 **По умолчанию:** undefined
 
 <a id="html-initialization"></a>
-# Пример с инициализацией через HTML
+# Пример инициализации через HTML
 ```HTML
 <div data-faze="tooltip" data-faze-tooltip-text="Текст подсказки" data-faze-tooltip-side="top">
   Блок с подсказкой
