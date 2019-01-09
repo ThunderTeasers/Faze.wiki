@@ -16,3 +16,38 @@ Faze.add({
   },
 });
 ```
+
+## Пример создания и использования плагина-класса
+```javascript
+/**
+ * Создаем плагин для использования
+ */
+Faze.add({
+  pluginName: 'PluginExample',
+  callback: () => {
+    class PluginExample {
+      constructor(name) {
+        this.name = name;
+      }
+
+      sayHello() {
+        console.log(`Привет ${this.name}!`);
+      }
+    }
+
+    return PluginExample;
+  },
+});
+
+/**
+ * Используем ранее созданный плагин
+ */
+Faze.add({
+  pluginName: 'PluginUseExample',
+  plugins: ['PluginExample'],
+  callback: (plugins) => {
+    const pluginExample = new plugins.PluginExample('Максим');
+    pluginExample.sayHello();
+  },
+});
+```
