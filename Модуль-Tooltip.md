@@ -10,7 +10,7 @@ Tooltip представляет из себя элемент, который п
 
 <a id="js-initialization"></a>
 # Пример инициализации через JS
-В JS:
+JS код:
 ```javascript
 Faze.add({
   pluginName: 'TooltipExample',
@@ -31,7 +31,7 @@ Faze.add({
 });
 ```
 
-В HTML:
+HTML код:
 ```HTML
 <div class="informer">Наведите для подсказки</div>
 ```
