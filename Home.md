@@ -59,3 +59,5 @@ Faze.add({
 [[Spoiler|Модуль Spoiler]]
 
 [[Zoom|Модуль Zoom]]
+
+[[Tab|Модуль Tab]]
