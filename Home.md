@@ -55,3 +55,4 @@ Faze.add({
 
 ## Доступные модули
 [[Tooltip|Модуль Tooltip]]
+[[Tooltip|Модуль Tooltip]]
