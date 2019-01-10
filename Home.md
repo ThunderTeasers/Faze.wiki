@@ -55,5 +55,7 @@ Faze.add({
 
 ## Доступные модули
 [[Tooltip|Модуль Tooltip]]
+
 [[Spoiler|Модуль Spoiler]]
+
 [[Zoom|Модуль Zoom]]
