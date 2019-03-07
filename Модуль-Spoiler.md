@@ -12,16 +12,16 @@ JS код:
 ```javascript
 Faze.add({
   pluginName: 'SpoilerExample',
-  condition: document.querySelectorAll('.spoiler').length,
+  condition: document.querySelectorAll('.js-spoiler').length,
   callback: () => {
-    new Faze.Spoiler(document.querySelector('.spoiler'));
-  }
+    new Faze.Spoiler(document.querySelector('.js-spoiler'));
+  },
 });
 ```
 
 HTML код:
 ```HTML
-<div class="spoiler">
+<div class="js-spoiler">
   <div class="title">Заголовок</div>
   <div class="body">
     Тело
