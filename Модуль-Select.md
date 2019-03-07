@@ -18,3 +18,15 @@ Faze.add({
   },
 });
 ```
+
+HTML код:
+```HTML
+<div class="js-select">
+  <div class="faze-title">Селект</div>
+  <div class="faze-body">
+    <div class="faze-option">Выбор 1</div>
+    <div class="faze-option">Выбор 2</div>
+    <div class="faze-option">Выбор 3</div>
+  </div>
+</div>
+```
