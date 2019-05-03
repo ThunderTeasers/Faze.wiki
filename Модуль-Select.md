@@ -98,3 +98,30 @@ HTML код:
 **Описание:** Выбранная опция
 
 **Тип:** HTMLElement | null
+
+<a id="html-initialization"></a>
+# Пример инициализации через HTML
+
+HTML код:
+```HTML
+<div class="faze-select" data-faze="select">
+  <div class="faze-title">Селект</div>
+  <div class="faze-body">
+    <div class="faze-option">Выбор 1</div>
+    <div class="faze-option">Выбор 2</div>
+    <div class="faze-option">Выбор 3</div>
+  </div>
+</div>
+```
+
+<a id="html-initialization-params"></a>
+## Параметры инициализации
+### data-faze-select-name
+**Описание:** имя для _input[type="hidden"]_, задается при необходимости его использования. Если не задавать значение, input не будет создаваться.
+
+**По умолчанию:** ''
+
+### data-faze-select-default
+**Описание:** флаг, указывающий на то, нужно ли селекту первичное значение("Выберите..."). Если задано **true** то нужно.
+
+**По умолчанию:** 'true'
