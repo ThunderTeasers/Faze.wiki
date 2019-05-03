@@ -61,3 +61,5 @@ Faze.add({
 [[Zoom|Модуль Zoom]]
 
 [[Tab|Модуль Tab]]
+
+[[Select|Модуль Select]]
