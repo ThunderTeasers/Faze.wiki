@@ -7,7 +7,7 @@
   * [Параметры инициализации](#js-initialization-params)
 * [Пример инициализациии через HTML](#html-initialization)
   * [Параметры инициализации](#html-initialization-params)
-[Доступные функции](#methods)
+* [Доступные функции](#methods)
 
 <a id="js-initialization"></a>
 # Пример инициализации через JS
