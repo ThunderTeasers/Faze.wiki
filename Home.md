@@ -65,3 +65,5 @@ Faze.add({
 [[Select|Модуль Select]]
 
 [[Dropdown|Модуль Dropdown]]
+
+[[Carousel|Модуль Carousel]]
