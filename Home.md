@@ -63,3 +63,5 @@ Faze.add({
 [[Tab|Модуль Tab]]
 
 [[Select|Модуль Select]]
+
+[[Dropdown|Модуль Dropdown]]
