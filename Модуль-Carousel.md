@@ -1,0 +1,153 @@
+# Описание
+Карусель в текущем варианте имеет две анимации изменения слайдов, а именно:
+* slide - где следующий слайд плавно сдвигает текущий в указанном направлении
+* fade  - где текущий слайд плавно исчезает, а на его месте плавно появляется следующий
+
+Так же, карусель имеет элементы управления, а именно:
+* пагинация  - точки которые сигнализируют какой слайд активен, так же есть возможность нажать на точку и перейти на слайд
+* стрелки    - стрелки переключения слайдов вперед/назад
+* счетчик    - счетчик слайдов, показывает текущий слайд и сколько слайдов всего
+
+**Оглавление**
+
+* [Пример инициализациии через JS](#js-initialization)
+  * [Параметры инициализации](#js-initialization-params)
+* [Пример инициализациии через HTML](#html-initialization)
+  * [Параметры инициализации](#html-initialization-params)
+
+<a id="js-initialization"></a>
+# Пример инициализации через JS
+JS код:
+```javascript
+Faze.add({
+  pluginName: 'CarouselExample',
+  condition: document.querySelectorAll('.carousel-product').length,
+  callback: () => {
+    new Faze.Carousel(document.querySelector('.carousel-product'), {
+      autoplay: true,
+      pages: true,
+      counter: true,
+    });
+  }
+});
+```
+
+HTML код:
+```HTML
+<div class="carousel-product">
+  <img src="https://via.placeholder.com/350x150">
+  <img src="https://via.placeholder.com/350x150">
+  <img src="https://via.placeholder.com/350x150">
+  <img src="https://via.placeholder.com/350x150">
+</div>
+```
+
+<a id="js-initialization-params"></a>
+## Параметры инициализации
+### autoplay
+**Описание:** флаг автовоспроизведения карусели.
+
+**Тип:** bool
+
+**По умолчанию:** false
+
+### counter
+**Описание:** отображать ли счетчик слайдов.
+
+**Тип:** bool
+
+**По умолчанию:** false
+
+### pages
+**Описание:** отображать ли пагинацию слайдов.
+
+**Тип:** bool
+
+**По умолчанию:** false
+
+### arrows
+**Описание:** отображать ли стрелки переключения.
+
+**Тип:** bool
+
+**По умолчанию:** true
+
+### duration
+**Описание:** время смены слайдов, в мс.
+
+**Тип:** number
+
+**По умолчанию:** 3000
+
+### useSlideFullSize
+**Описание:** учитывать ли при измерении размера слайда его "margin".
+
+**Тип:** bool
+
+**По умолчанию:** false
+
+### callbacks -> created
+**Описание:** пользовательская функция, исполняющаяся при создании
+
+**Аргументы:** _CallbackData_
+
+**По умолчанию:** undefined
+
+### callbacks -> changed
+**Описание:** пользовательская функция, исполняющаяся при выборе другой опции
+
+**Аргументы:** _CallbackData_
+
+**По умолчанию:** undefined
+
+## CallbackData
+
+### title
+**Описание:** DOM элемент заголовка селекта
+
+**Тип:** HTMLElement
+
+### body
+**Описание:** DOM элемент тела селекта
+
+**Тип:** HTMLElement
+
+### value
+**Описание:** выбранное значение
+
+**Тип:** string | null
+
+### selectedOption
+**Описание:** Выбранная опция
+
+**Тип:** HTMLElement | null
+
+<a id="html-initialization"></a>
+# Пример инициализации через HTML
+
+HTML код:
+```HTML
+<div class="carousel-product" data-faze="carousel">
+  <img src="https://via.placeholder.com/350x150">
+  <img src="https://via.placeholder.com/350x150">
+  <img src="https://via.placeholder.com/350x150">
+  <img src="https://via.placeholder.com/350x150">
+</div>
+```
+
+<a id="html-initialization-params"></a>
+## Параметры инициализации
+### data-faze-select-name
+**Описание:** имя для _input[type="hidden"]_, задается при необходимости его использования. Если не задавать значение, input не будет создаваться.
+
+**По умолчанию:** ''
+
+### data-faze-select-default
+**Описание:** флаг, указывающий на то, нужно ли селекту первичное значение("Выберите..."). Если задано **true** то нужно.
+
+**По умолчанию:** 'true'
+
+### data-faze-select-position-top-offset
+**Описание:** сдвиг тела селекта от верхнего края заголовка, например для отображения там стрелочки.
+
+**По умолчанию:** '0'
