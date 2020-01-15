@@ -79,7 +79,7 @@ HTML код:
 **По умолчанию:** -
 
 ### selectors -> items
-**Описание:** CSS селектор для выборки элементов в отете от сервера
+**Описание:** CSS селектор для выборки элементов в ответе от сервера
 
 **Тип:** string
 
@@ -112,3 +112,48 @@ HTML код:
 **Тип:** string
 
 **По умолчанию:** 'Загрузка...'
+
+<a id="html-initialization"></a>
+# Пример инициализации через HTML
+
+HTML код:
+```HTML
+<div class="js-page" data-faze="page" data-faze-page-modules-get="##main-Module##" data-faze-page-table_name="item">
+  <div class="item">Элемент 1</div>
+  <div class="item">Элемент 2</div>
+  <div class="item">Элемент 3</div>
+  <div class="item">Элемент 4</div>
+</div>
+```
+
+<a id="html-initialization-params"></a>
+## Параметры инициализации
+### data-faze-page-offset
+**Описание:** сдвиг изначальной выборки элементов(чаще всего равен quantity)
+
+**По умолчанию:** '10'
+
+### data-faze-page-quantity
+**Описание:** количество подгружаемых элементов за одно нажатие кнопки
+
+**По умолчанию:** '10'
+
+### data-faze-page-modify_path
+**Описание:** нужно ли изменять путь по сайту(через HTML5 history)
+
+**По умолчанию:** 'false'
+
+### data-faze-page-table_name
+**Описание:** префикс таблицы в Plarson
+
+**По умолчанию:** ''
+
+### data-faze-page-modules-get
+**Описание:** ID модуля который запрашиваем для новых элементов в Plarson
+
+**По умолчанию:** ''
+
+### data-faze-page-selectors-items
+**Описание:** CSS селектор для выборки элементов в ответе от сервера
+
+**По умолчанию:** '.item'
